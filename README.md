@@ -39,19 +39,19 @@ End-to-end exploratory analysis of a global superstore's sales data (2015–2018
 
 Sales in 2018 were about 50% higher than in 2015.
 
-![Yearly sales](images/01_yearly_sales.png)
+![Yearly sales](01_yearly_sales.png)
 
 ### 2. Strong seasonality
 November ($350K), December ($321K) and September ($300K) are the top months, so sales peak in the fall and holiday season.
 
-![Monthly trend](images/02_monthly_trend.png)
+![Monthly trend](02_monthly_trend.png)
 
 ### 3. Three categories are almost evenly balanced
 Technology leads with 36.6% of sales, followed by Furniture (32.2%) and Office Supplies (31.2%). At sub-category level, **Phones** ($327K) and **Chairs** ($323K) are the top sellers.
 
-![Category sales](images/03_category_sales.png)
-![Sub-category sales](images/04_subcategory_sales.png)
-![Top products](images/05_top_products.png)
+![Category sales](03_category_sales.png)
+![Sub-category sales](04_subcategory_sales.png)
+![Top products](05_top_products.png)
 
 ### 4. West and East regions drive 61% of sales
 | Region | Sales |
@@ -63,15 +63,15 @@ Technology leads with 36.6% of sales, followed by Furniture (32.2%) and Office S
 
 California ($446K) and New York ($306K) alone account for about one third of all sales. Texas is third ($169K).
 
-![Region sales](images/06_region_sales.png)
-![Top states](images/07_top_states.png)
-![Top cities](images/08_top_cities.png)
+![Region sales](06_region_sales.png)
+![Top states](07_top_states.png)
+![Top cities](08_top_cities.png)
 
 ### 5. Consumers are the largest segment
 Consumer 50.8%, Corporate 30.4%, Home Office 18.8%.
 
-![Segment sales](images/09_segment_sales.png)
-![Top customers](images/10_top_customers.png)
+![Segment sales](09_segment_sales.png)
+![Top customers](10_top_customers.png)
 
 ### 6. Delivery speed by shipping mode
 | Ship Mode | Avg delivery days |
@@ -81,7 +81,7 @@ Consumer 50.8%, Corporate 30.4%, Home Office 18.8%.
 | Second Class | 3.2 |
 | Standard Class | 5.0 |
 
-![Delivery days](images/11_delivery_days.png)
+![Delivery days](11_delivery_days.png)
 
 ## Business Recommendations
 
@@ -91,11 +91,13 @@ Consumer 50.8%, Corporate 30.4%, Home Office 18.8%.
 4. **Invest in Technology and Furniture:** Phones and Chairs are the top sub-categories, so keep them well stocked and consider bundles.
 5. **Develop the Corporate and Home Office segments:** Consumers already dominate, so B2B offers and loyalty programs could unlock additional growth.
 
+> These recommendations are based on sales revenue only, because the dataset has no profit data.
+
 ## Project Structure
 
 ```
 sales-analysis/
-├── images/
+├── 01_yearly_sales.png ... 11_delivery_days.png
 ├── sales_analysis.ipynb
 ├── train.csv
 ├── requirements.txt
